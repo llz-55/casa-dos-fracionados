@@ -34,6 +34,7 @@ Pasta de cada perfume em `perfumes/` e o nome completo. Links diretos no formato
 | [BID-AISH](perfumes/BID-AISH) | Bidaya Aisha Princess | 3 |
 | [BID-HABK](perfumes/BID-HABK) | Bidaya Habibi King | 3 |
 | [BID-SOTR](perfumes/BID-SOTR) | Bidaya Sex on The Rocks | 3 |
+| [BID-VAPO](perfumes/BID-VAPO) | Bidaya Vanilla P*rn | 1 (+ capa 1 ml) |
 | [BOA-ARDE](perfumes/BOA-ARDE) | Boadicea The Victorious Ardent | 3 |
 | [BOA-BLUE](perfumes/BOA-BLUE) | Boadicea The Victorious Blue Sapphire | 3 |
 | [BOA-COMP](perfumes/BOA-COMP) | Boadicea The Victorious Complex | 3 |
@@ -96,6 +97,7 @@ Pasta de cada perfume em `perfumes/` e o nome completo. Links diretos no formato
 | [LAB-EFFE](perfumes/LAB-EFFE) | Lab 8 Effervescent | 3 |
 | [LAB-EFSU](perfumes/LAB-EFSU) | Lab 8 Effervescent Summer | 3 |
 | [LAB-ENIG](perfumes/LAB-ENIG) | Lab 8 Enigmático | 3 |
+| [LAT-ASAD](perfumes/LAT-ASAD) | Lattafa Asad | 1 (+ capa 1 ml) |
 | [LAV-BAKH](perfumes/LAV-BAKH) | Laverne Bakhur Classic | 3 |
 | [LOE-7COB](perfumes/LOE-7COB) | Loewe 7 Cobalt | 3 |
 | [LPZ-SUHA](perfumes/LPZ-SUHA) | Lorenzo Pazzaglia Summer Hammer | 3 |
