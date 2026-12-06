@@ -242,3 +242,4 @@ Pasta de cada perfume em `perfumes/` e o nome completo. Links diretos no formato
 - `padrao/capacidade-ate-15ml.jpg` — volumetrias de 9 a 15 ml
 - `padrao/autonomia-borrifadas.jpg`
 - `padrao/avaliacao.jpg`
+- `padrao/medidas-1a3ml.jpg` — especificações técnicas do frasco (3 ml, 5,5 cm x 1,5 cm); usar nas volumetrias de 1 a 3 ml (de 4 ml pra cima não usa)
