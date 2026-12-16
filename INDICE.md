@@ -243,3 +243,9 @@ Pasta de cada perfume em `perfumes/` e o nome completo. Links diretos no formato
 - `padrao/autonomia-borrifadas.jpg`
 - `padrao/avaliacao.jpg`
 - `padrao/medidas-1a3ml.jpg` — especificações técnicas do frasco (3 ml, 5,5 cm x 1,5 cm); usar nas volumetrias de 1 a 3 ml (de 4 ml pra cima não usa)
+
+## Kits e brinde
+
+- `kits/brinde/CODIGO.jpg` — perfume + decant + "Brinde do dia" (17 perfumes; sem Lattafa por enquanto)
+- `kits/combos/KIT-CODIGO1-CODIGO2.jpg` — dois perfumes, cada um com seu decant (todas as combinações dos 17 perfumes, 136 fotos)
+- `kits/KIT-*.jpg` — kits antigos com volumes no nome
