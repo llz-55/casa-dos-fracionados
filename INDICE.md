@@ -238,6 +238,8 @@ Pasta de cada perfume em `perfumes/` e o nome completo. Links diretos no formato
 
 ## Fotos padrão
 
+- `padrao/sempre-a-mao.jpg` — "Seu perfume, sempre à mão"; usada nos kits de 2 decants (posição 4)
+- `padrao/volume-do-decant.jpg` — "Volume do seu decant" (frascos de 3 e 5 ml); usada nos kits de 2 decants (posição 7)
 - `padrao/capacidade-ate-8ml.jpg` — volumetrias até 8 ml
 - `padrao/capacidade-ate-15ml.jpg` — volumetrias de 9 a 15 ml
 - `padrao/autonomia-borrifadas.jpg`
